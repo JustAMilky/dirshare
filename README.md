@@ -1,6 +1,12 @@
 # dirshare
 Simple program that makes use of Git to seamlessly synchronise the contents of a directory on two or more computers.
 
+## Notice!
+This software is unfinished and has some cases in which a git error can occur which is not resolved automatically. This is not a final version of Dirshare and things are subject to change.
+
+## Requirements
+Git must be installed for Dirshare to work properly, as Dirshare is mostly a wrapper for Git.
+
 ## Why??
 Why use dirshare when git exists? Dirshare is not trying to be a version control system or intended for management of complex projects. It's meant to serve a similar purpose to cloud services like OneDrive, Google Drive, iCloud, etc but free, open-source, more seamless (you don't have to upload and download from a cloud service), and not trying to harvest your data. For example, if you had a work, school, or otherwise mobile laptop and a home PC and wanted to synchronise your personal files across the two, you could either install a OneDrive client or manually upload them to and download them from your cloud storage service of choice every time you wanted to switch where you were working, or you could set up a share and have any files you place in it be seamlessly synchronised between the two computers in real time. Aditionally, for group projects that don't quite warrant a whole git repository, like school projects, you could set up a share and have every member of the group join in so that work can be done seamlessly and efficiently.
 
@@ -45,6 +51,8 @@ dirshare watch
 ```
 
 ### dirshare status
+*Unimplemented!*
+
 Reports the listening and synchronisation status of the share associated with the current working directory.
 
 #### Usage
@@ -53,6 +61,8 @@ dirshare status
 ```
 
 ### dirshare start/dirshare stop
+*Unimplemented!*
+
 Start or pause the synchronsiation of the share associated with the current working directory.
 
 #### Usage
